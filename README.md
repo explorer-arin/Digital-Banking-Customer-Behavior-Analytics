@@ -7,52 +7,52 @@ This project aims to analyze customer banking behavior and transaction patterns,
 
 1. What is the age distribution of customers?
 
-![Age distribution](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/age_distribution.png)
+![Age distribution](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/age_distribution.png)
 
 2. What is the gender distribution of customers?
 
-![Gender distribution](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/gender_distribution.png)
+![Gender distribution](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/gender_distribution.png)
 
 3. Which 10 locations have the highest number of customers?
 
-![Top 10 locations](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/top_10_location.png)
+![Top 10 locations](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/top_10_location.png)
 
 4. What is the distribution of account balances?
 
-![Account balance distribution](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/account_balance.png)
+![Account balance distribution](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/account_balance.png)
 
-![Account balance distribution](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/account_balance2.png)
+![Account balance distribution](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/account_balance2.png)
 
 5. Which age group contributes the highest transaction amount?
 
-![Age group](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/age_group.png)
+![Age group](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/age_group.png)
 
 6. At what hours do customers transact the most?
 
-![Transaction hour](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/transaction_hour.png)
+![Transaction hour](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/transaction_hour.png)
 
 7. Which day of the week has the highest transaction activity?
 
-![Transaction weekday](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/weekday_transaction.png)
+![Transaction weekday](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/weekday_transaction.png)
 
 8. Which month has the highest transaction volume and value?
 
-![Transaction month](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/monthly_amount.png)
+![Transaction month](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/monthly_amount.png)
 
 9. Who are the top 10 customers by transaction amount?
 
-![Top 10 customers](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/top_10_customers.png)
+![Top 10 customers](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/top_10_customers.png)
 
 10. Is there a relationship between account balance and transaction amount?
 
-![Account balance vs transaction amount](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/account_balance_transaction.png)
+![Account balance vs transaction amount](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/account_balance_transaction.png)
 
 11. How are customers distributed across Customer Types
 
-![Customer type](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/customer_type.png)
+![Customer type](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/customer_type.png)
 12. Is there any relationship between customer age, account balance, transaction amount, and transaction hour?
 
-![Correlation heatmap](https://github.com/curious-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/correlation_heatmap.png)
+![Correlation heatmap](https://github.com/explorer-arin/Digital-Banking-Customer-Behavior-Analytics/blob/main/images/correlation_heatmap.png)
 
 
 ## 📈 Dataset 
